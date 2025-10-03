@@ -433,9 +433,10 @@ function init() {
     updateCurrencyConverter();
     updateTemperatureConverter();
     
-    // Fetch currency rates and update daily
+    // Fetch currency rates immediately when user opens the app
     fetchCurrencyRates();
-    setInterval(fetchCurrencyRates, 24 * 60 * 60 * 1000); // Every 24 hours
+    // Update currency rates every minute while the user is active
+    setInterval(fetchCurrencyRates, 60 * 1000); // Every minute
 }
 
 // Start the application when the DOM is loaded
