@@ -260,6 +260,9 @@ async function fetchCurrencyRates() {
         // Update last updated time
         const now = new Date();
         currencyLastUpdated.textContent = `Last updated: ${now.toLocaleString()}`;
+        
+        // Immediately update the currency converter display with new rates
+        updateCurrencyConverter();
     } catch (error) {
         console.error('Error fetching currency rates:', error);
         // Fallback to static rates with updated timestamp
