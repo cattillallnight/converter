@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Converter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Converter</h1>
+            <p class="subtitle">Your cute & cozy conversion companion ✨</p>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+
+        <div class="converters-container">
+            <!-- Unit Converter -->
+            <div class="converter-card unit">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <i class="fas fa-ruler"></i>
+                    </div>
+                    <h2 class="card-title">Unit Converter</h2>
+                </div>
+                
+                <div class="converter-form">
+                    <div class="unit-categories">
+                        <button class="unit-category-btn active" data-category="Length">Length</button>
+                        <button class="unit-category-btn" data-category="Weight">Weight</button>
+                        <button class="unit-category-btn" data-category="Volume">Volume</button>
+                        <button class="unit-category-btn" data-category="Area">Area</button>
+                    </div>
+                    
+                    <div class="unit-selectors">
+                        <div class="input-group">
+                            <input type="number" id="unitValue" placeholder="Enter value" class="fade-in">
+                            <select id="unitFrom"></select>
+                        </div>
+                        
+                        <button class="swap-btn" id="unitSwap">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                        
+                        <div class="input-group">
+                            <select id="unitTo"></select>
+                        </div>
+                    </div>
+                    
+                    <div class="result-container" id="unitResult">
+                        Your converted value will appear here
+                    </div>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-ruler-combined"></i>
+                </div>
+            </div>
+            
+            <!-- Currency Converter -->
+            <div class="converter-card currency">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h2 class="card-title">Currency Converter</h2>
+                </div>
+                
+                <div class="converter-form">
+                    <div class="input-group">
+                        <input type="number" id="currencyValue" placeholder="Enter amount" class="fade-in">
+                        <select id="currencyFrom"></select>
+                    </div>
+                    
+                    <button class="swap-btn" id="currencySwap">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                    
+                    <div class="input-group">
+                        <select id="currencyTo"></select>
+                    </div>
+                    
+                    <div class="result-container" id="currencyResult">
+                        Your converted amount will appear here
+                    </div>
+                    <div class="last-updated" id="currencyLastUpdated">
+                        Last updated: Just now
+                    </div>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-money-bill-wave"></i>
+                </div>
+            </div>
+            
+            <!-- Temperature Converter -->
+            <div class="converter-card temperature">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h2 class="card-title">Temperature Converter</h2>
+                </div>
+                
+                <div class="converter-form">
+                    <div class="input-group">
+                        <input type="number" id="tempValue" placeholder="Enter temperature" class="fade-in">
+                        <select id="tempFrom">
+                            <option value="C">Celsius (°C)</option>
+                            <option value="F">Fahrenheit (°F)</option>
+                            <option value="K">Kelvin (K)</option>
+                            <option value="R">Rankine (°R)</option>
+                        </select>
+                    </div>
+                    
+                    <button class="swap-btn" id="tempSwap">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                    
+                    <div class="input-group">
+                        <select id="tempTo">
+                            <option value="F">Fahrenheit (°F)</option>
+                            <option value="C">Celsius (°C)</option>
+                            <option value="K">Kelvin (K)</option>
+                            <option value="R">Rankine (°R)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="result-container" id="tempResult">
+                        Your converted temperature will appear here
+                    </div>
+                </div>
+                
+                <div class="illustration">
+                    <i class="fas fa-sun"></i>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>@cattillallnight</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
